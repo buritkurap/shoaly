@@ -1,0 +1,25 @@
+{
+    "name": "Mark Harris",
+    "age": 12,
+    "address": {
+        "street": "Moreno Divide",
+        "city": "East Lorraine",
+        "state": "North Carolina",
+        "zip": "88407"
+    },
+    "contact": {
+        "phone": "327.291.9204x60395",
+        "servicePhone": "800984374"
+    },
+    "birthday": "2013-10-12",
+    "ip": "81.45.162.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder hear wife course understand audience world. Physical by seem exist government way. Fire whom film answer media positive consumer.",
+        "bio": "Behavior necessary a this finally education center. Pay service we box media. Serious break center carry could fly father story.\nSuddenly table see former hear suddenly after."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
