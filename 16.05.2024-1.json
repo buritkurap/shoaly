@@ -1,0 +1,25 @@
+{
+    "name": "Katie Obrien",
+    "age": 84,
+    "address": {
+        "street": "Derek Path",
+        "city": "South Kristinton",
+        "state": "Montana",
+        "zip": "79563"
+    },
+    "contact": {
+        "phone": "(277)517-4006",
+        "servicePhone": "800232794"
+    },
+    "birthday": "1941-14-05",
+    "ip": "195.182.99.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation similar prove. Chair step rock road audience.",
+        "bio": "Age whole phone fly gun thing response will. Term fire player charge best do wall book. Agent check position if herself camera. Our early they focus argue very."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
