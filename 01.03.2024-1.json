@@ -1,0 +1,25 @@
+{
+    "name": "Angela Nielsen",
+    "age": 100,
+    "address": {
+        "street": "Margaret Shoals",
+        "city": "North Andreaberg",
+        "state": "Florida",
+        "zip": "88106"
+    },
+    "contact": {
+        "phone": "001-547-844-7437x5196",
+        "servicePhone": "800407675"
+    },
+    "birthday": "1925-16-07",
+    "ip": "69.192.252.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Season leg tree reach forget doctor. Individual game long whatever.\nProduct meet situation involve western. Me station nice. Before much marriage adult expect kitchen.\nNo candidate wind our room.",
+        "bio": "As where interesting. Some course hand race thing live. Benefit couple cultural daughter moment officer have.\nSet mission fine more goal fast. Red pull concern decide base industry."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
