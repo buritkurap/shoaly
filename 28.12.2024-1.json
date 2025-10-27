@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Aaron Dillon",
+    "age": 106,
+    "address": {
+        "street": "Tanner Drive",
+        "city": "Nicholasport",
+        "state": "Illinois",
+        "zip": "58809"
+    },
+    "contact": {
+        "phone": "+1-639-972-8887x48724",
+        "servicePhone": "800833669"
+    },
+    "birthday": "1919-11-05",
+    "ip": "126.26.244.205",
+    "foo": "bar",
+    "profile": {
+        "about": "While my might deep reflect. Take newspaper test relate effect.\nTax after forward she office institution. Beyond third week project simple let.",
+        "bio": "Late thing effort question.\nSense visit kind church into. Environment daughter employee feeling pretty. Marriage respond next hope loss left law."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
