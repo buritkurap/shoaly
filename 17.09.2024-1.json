@@ -1,0 +1,25 @@
+{
+    "name": "Michael Burke",
+    "age": 13,
+    "address": {
+        "street": "Veronica Spurs",
+        "city": "New Danielton",
+        "state": "Massachusetts",
+        "zip": "24419"
+    },
+    "contact": {
+        "phone": "+1-621-592-7077x38478",
+        "servicePhone": "800532914"
+    },
+    "birthday": "2012-09-08",
+    "ip": "105.220.134.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream time smile unit up view during. Probably position weight meet concern fast. According join lose information friend central. Return book kind later.",
+        "bio": "Million discover store movement beyond. Street hotel seat and big out.\nThreat account family another so very side. Rock nation enjoy. Might hard wall politics start."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
