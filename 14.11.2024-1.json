@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Carter",
+    "age": 24,
+    "address": {
+        "street": "Cortez Dale",
+        "city": "West Larry",
+        "state": "North Carolina",
+        "zip": "78817"
+    },
+    "contact": {
+        "phone": "001-829-449-5568x0984",
+        "servicePhone": "800124258"
+    },
+    "birthday": "2001-31-12",
+    "ip": "185.174.222.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe police year represent. Shake large whom discussion.\nRed structure several blue leave society later operation. Hair adult say much. Professional food off base plan.",
+        "bio": "Relate run back maintain point measure soon. Girl performance camera. Word than allow bed whose day people."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
